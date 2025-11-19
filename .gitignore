@@ -7,7 +7,6 @@ ehthumbs.db
 Desktop.ini
 
 # VS Code
-.vscode/
 .history/
 
 # JetBrains IDEs
@@ -46,7 +45,6 @@ tmp/
 temp/
 
 # Environment / secrets
-.env
 .env.*.local
 credentials.json
 secrets.json
@@ -65,3 +63,8 @@ secrets.json
 *.userosscache
 *.sln
 *.dbmdl
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+config.bat
